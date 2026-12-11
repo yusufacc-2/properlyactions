@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-11T02:04:28.894021",
-  "article_count": 24,
+  "last_updated": "2026-12-11T18:44:20.784588",
+  "article_count": 23,
   "articles": [
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/average-rent-to-hit-1400-a-month-in-2027-forecast/",
+      "title": "Average rent to hit \u00a31,400 a month in 2027 \u2013 forecast",
+      "summary": "Zoopla has made a detailed forecast",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/average-rent-to-hit-1400-a-month-in-2027-forecast/",
+      "source": "Landlord Today",
+      "published": "Fri, 11 Dec 2026 00:20:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1713429934-1.jpg",
+      "ai_summary": "- Zoopla predicts that average rents in the UK will soar to \u00a31,400 per month by 2027.\n- The forecast highlights ongoing challenges in the rental market amid rising demand and limited housing supply."
+    },
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/moist-landlords-rely-on-agents-to-handle-red-tape-claim/",
+      "title": "Most landlords rely on agents to handle red tape \u2013 claim",
+      "summary": "The Letting Partnership makes the claim",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/moist-landlords-rely-on-agents-to-handle-red-tape-claim/",
+      "source": "Landlord Today",
+      "published": "Fri, 11 Dec 2026 00:15:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/4b834dc9-24dc-4d65-a142-8b721ec25f38.png",
+      "ai_summary": "- A significant number of landlords depend on property agents to navigate regulatory complexities in the rental market, as reported by The Letting Partnership.  \n- The reliance on agents highlights the challenges landlords face in managing compliance with increasing red tape.  "
+    },
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/rics-warns-of-more-rent-rises-as-more-landlords-quit/",
+      "title": "RICS warns of future rent rises as more landlords quit",
+      "summary": "Landlord instructions dwindle, with the net balance remaining firmly negative at -31%.",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/rics-warns-of-more-rent-rises-as-more-landlords-quit/",
+      "source": "Landlord Today",
+      "published": "Fri, 11 Dec 2026 00:04:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2330953643.jpg",
+      "ai_summary": "- RICS signals potential rent hikes as landlord departures contribute to dwindling rental supply.  \n- The net balance of landlord instructions stands at a concerning -31%, indicating a significant decline in rental stock."
+    },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/making-tax-digital-sign-up-flop-with-more-than-half-still-to-file-returns/",
       "title": "Making Tax Digital sign-up flop with more than half still to file returns",
@@ -10,7 +40,7 @@
       "source": "Landlord Today",
       "published": "Thu, 10 Dec 2026 00:05:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/a74cce0f-ecf2-4124-bbb0-8b826d94579d.png",
-      "ai_summary": "- Over 50% of individuals required to file under the Making Tax Digital initiative have missed the deadline, even after six months.\n- The sluggish sign-up rate raises concerns about compliance and the effectiveness of the new tax regulations."
+      "ai_summary": "- Over 50% of individuals required to file returns under Making Tax Digital regulations have missed the deadline.\n- The initiative, launched six months ago, is struggling to achieve compliance among taxpayers."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/tenant-satisfaction-private-renters-score-higher-than-social-tenants/",
@@ -20,7 +50,7 @@
       "source": "Landlord Today",
       "published": "Thu, 10 Dec 2026 00:04:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/61aeec96-27fb-40ac-b23a-b946558a483b.png",
-      "ai_summary": "- Private renters report higher satisfaction levels compared to social tenants, according to the latest English Housing Survey.  \n- The survey highlights significant differences in tenant experiences across rental sectors in the UK."
+      "ai_summary": "- Private renters report higher satisfaction levels compared to social tenants, as revealed by the recent English Housing Survey.  \n- The findings highlight a growing disparity in living experiences between different rental sectors in the UK."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/green-party-council-to-expand-licensing-to-every-rental-property/",
@@ -30,7 +60,7 @@
       "source": "Landlord Today",
       "published": "Thu, 10 Dec 2026 00:03:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/ee544c37-2d5d-4f9a-9d91-2f9b73b57bfa.png",
-      "ai_summary": "- A UK council predominantly led by Green and Labour councillors plans to extend licensing requirements to all rental properties.\n- This initiative aims to enhance regulation and oversight within the rental market."
+      "ai_summary": "- A Green Party-led council plans to implement licensing for every rental property in the area.  \n- The council's decision reflects the influence of its Green and Labour majority.  "
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/more-hmo-tenants-keeping-pets-new-data/",
@@ -40,7 +70,7 @@
       "source": "Landlord Today",
       "published": "Thu, 10 Dec 2026 00:01:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/f918d600-4d9e-4a39-8396-fa573e06d0dc.png",
-      "ai_summary": "- The Renters Rights Act is empowering more tenants in the UK to advocate for pet-friendly policies in Houses of Multiple Occupation (HMOs).\n- Recent data indicates a significant rise in HMO tenants requesting permission to keep pets, reflecting changing attitudes towards pet ownership in rental housing."
+      "ai_summary": "- The Renters Rights Act is empowering more tenants to request permission to keep pets in HMOs.  \n- New data shows a significant increase in pet ownership among tenants, reflecting changing attitudes towards animals in rental properties.  "
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlord-ignored-housing-safety-order-and-hit-with-hefty-fine/",
@@ -50,7 +80,7 @@
       "source": "Landlord Today",
       "published": "Thu, 10 Dec 2026 00:00:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/9123770c-8d07-43d2-95aa-b4ba4981707f.png",
-      "ai_summary": "- A London landlord faced significant penalties for disregarding a housing safety order imposed by the local council.  \n- The council's enforcement action underscores the importance of compliance with housing regulations to ensure tenant safety."
+      "ai_summary": "- A London landlord faced a significant fine after disregarding a housing safety order issued by the local council.  \n- The council's enforcement highlights the importance of compliance with safety regulations in rental properties."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/government-will-not-share-landlord-information-on-database/",
@@ -60,7 +90,7 @@
       "source": "Landlord Today",
       "published": "Wed, 09 Dec 2026 00:05:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/9f732777-b50e-43fb-aa56-fb72d7f7b61f.png",
-      "ai_summary": "- The UK government has decided against sharing landlord information, following the NRLA's threat of legal action.  \n- This move reinforces privacy for landlords amid ongoing discussions on rental regulations.  "
+      "ai_summary": "- The UK government has decided against sharing landlord information from its database, despite prior threats of legal action from the NRLA.\n- This decision raises concerns over transparency and accountability in the rental sector amid ongoing discussions on landlord regulations."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/new-software-for-landlords-hit-by-making-tax-digital/",
@@ -70,7 +100,7 @@
       "source": "Landlord Today",
       "published": "Wed, 09 Dec 2026 00:03:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/2281ac51-8a35-4c13-b507-1361296080eb.png",
-      "ai_summary": "- New software launches to assist landlords in adapting to the upcoming changes in Making Tax Digital (MTD) regulations.  \n- The MTD income threshold will decrease over the next 18 months, prompting landlords to prepare for new compliance requirements."
+      "ai_summary": "- Landlords face new challenges as Making Tax Digital (MTD) income threshold decreases over the next 18 months.\n- New software tools are being introduced to help landlords navigate the updated MTD requirements."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/council-boss-appealed-at-private-landlord-eviction-decision/",
@@ -80,7 +110,7 @@
       "source": "Landlord Today",
       "published": "Wed, 09 Dec 2026 00:02:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/788bd7c4-7776-4f1a-9433-c53b78b3ed30.png",
-      "ai_summary": "- A council leader expresses outrage over a private landlord's eviction decision, highlighting community concerns.\n- The controversial development in question was sold by the council nearly three years prior."
+      "ai_summary": "- A council leader expresses outrage over a private landlord's decision to evict tenants from a council-sold property.  \n- The property in question had been sold by the council nearly three years earlier, raising concerns about tenant welfare."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/new-mortgage-product-targets-landlord-flexibility/",
@@ -90,7 +120,7 @@
       "source": "Landlord Today",
       "published": "Wed, 09 Dec 2026 00:00:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/265a1dd4-d33d-4452-822b-a7dec302ea40.png",
-      "ai_summary": "- A fresh mortgage product designed for landlords has just launched, offering enhanced flexibility.  \n- These innovative options are now available to help landlords adapt to changing market demands."
+      "ai_summary": "- A newly launched mortgage product offers enhanced flexibility for landlords, catering to their evolving needs.\n- These innovative mortgage solutions are available for application immediately."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/labour-council-lobbies-burnham-for-rent-control-powers/",
@@ -100,7 +130,7 @@
       "source": "Landlord Today",
       "published": "Tue, 08 Dec 2026 00:06:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/76da6fed-bf20-4647-ad1f-143dcee067cc.png",
-      "ai_summary": "- Islington council calls for rent control powers to cap soaring average rents, currently at \u00a32,828\u2014over \u00a3500 above the London norm.  \n- The Labour-led council, supported by Green Party members, is pushing for private rent caps amid rising housing costs in the borough."
+      "ai_summary": "- Islington council pushes for rent control powers, citing average monthly rents of \u00a32,828 \u2014 over \u00a3500 higher than the London average.  \n- The council, predominantly Labour, has launched a petition to implement private rent caps in response to escalating housing costs."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/councils-start-to-hassle-landlords-about-database/",
@@ -110,7 +140,7 @@
       "source": "Landlord Today",
       "published": "Tue, 08 Dec 2026 00:05:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/1bba0523-3d89-4049-9867-4f8012347eec.png",
-      "ai_summary": "- Councils are ramping up pressure on landlords regarding compliance with the new property database.  \n- The database will begin its rollout in the first region next week, marking a significant step in regulatory enforcement."
+      "ai_summary": "- Councils are ramping up efforts to enforce new regulations, urging landlords to comply with the upcoming database launch.  \n- The database will be implemented in its initial region starting next week, marking a significant shift in local property management.  "
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/government-digs-its-heels-in-about-12-month-re-let-ban/",
@@ -120,47 +150,77 @@
       "source": "Landlord Today",
       "published": "Tue, 08 Dec 2026 00:04:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/79c2e2fc-7c0e-42f6-8b24-46991cc4ec65.png",
-      "ai_summary": "- The UK government remains firm on its controversial ban restricting landlords from re-letting properties for 12 months, as part of the Renters Rights Act.  \n- This policy continues to stir debate and concern among stakeholders in the property market."
+      "ai_summary": "- The UK government remains firm on enforcing the controversial 12-month re-let ban in the Renters Rights Act.  \n- This stance continues to spark significant debate and concern among landlords and property industry stakeholders."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/crunch-week-for-future-of-landlord-database/",
-      "title": "Crunch week for future of Landlord Database",
-      "summary": "The government has until this coming Friday to respond",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/crunch-week-for-future-of-landlord-database/",
-      "source": "Landlord Today",
-      "published": "Mon, 07 Dec 2026 00:05:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_542934601.jpg",
-      "ai_summary": "- The UK government has a looming deadline of this Friday to address the future of the controversial Landlord Database.  \n- The decision will significantly impact the regulation and management of landlords across the country."
+      "id": "https://thenegotiator.co.uk/news/products-services-news/street-co-uk-launches-personalised-agency-review-for-2026/?utm_source=rss&utm_medium=rss&utm_campaign=street-co-uk-launches-personalised-agency-review-for-2026",
+      "title": "Street.co.uk launches personalised agency review for 2026",
+      "summary": "Street Unpacked gives customers a personalised round-up of achievements, memorable moments, team highlights and an agency review from the past year.\nThe post Street.co.uk launches personalised agency review for 2026 appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/products-services-news/street-co-uk-launches-personalised-agency-review-for-2026/?utm_source=rss&utm_medium=rss&utm_campaign=street-co-uk-launches-personalised-agency-review-for-2026",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 10:32:10 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Street.co_.uk-2026-agency-review-crm.jpg",
+      "ai_summary": "- Street.co.uk introduces Street Unpacked, a personalized agency review for 2026 that highlights achievements, memorable moments, and team highlights.  \n- This new feature offers customers a tailored summary of their agency's performance over the past year."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/shocking-lack-of-awareness-of-new-private-rental-database/",
-      "title": "Shocking lack of awareness of new private rental database",
-      "summary": "The database rolls out from the end of next week",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/shocking-lack-of-awareness-of-new-private-rental-database/",
-      "source": "Landlord Today",
-      "published": "Mon, 07 Dec 2026 00:03:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/bfd68475-9f54-418d-a9fc-5c1ad3e328ca.png",
-      "ai_summary": "- A new private rental database is set to launch next week, yet there is a startling lack of awareness among tenants and landlords.  \n- The rollout highlights a significant gap in communication and preparation for those affected by the upcoming changes in the rental market."
+      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/downsizing-and-realistic-pricing-named-as-key-trends-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=downsizing-and-realistic-pricing-named-as-key-trends-for-2027",
+      "title": "Downsizing and realistic pricing named as key trends for 2027",
+      "summary": "Nick Leeming, Chairman of Jackson-Stops, says demand is there to be released but borrowing costs remain high.\nThe post Downsizing and realistic pricing named as key trends for 2027 appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/downsizing-and-realistic-pricing-named-as-key-trends-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=downsizing-and-realistic-pricing-named-as-key-trends-for-2027",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 05:55:54 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/nickleeming.jpeg",
+      "ai_summary": "- Downsizing and realistic pricing are projected to dominate the UK property market in 2027, driven by significant demand amidst high borrowing costs.  \n- Nick Leeming, Chairman of Jackson-Stops, emphasizes the potential for released demand if pricing aligns with market realities."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/greens-back-on-warpath-against-private-landlords/",
-      "title": "Greens back on warpath against private landlords",
-      "summary": "The Green Party wants the Scottish Government to being in rent controls alongside its latest landlord tax. Scottish Finance Secretary Jenny Gilruth unveiled a six-percentage-point increase in income tax on property income for Scottish-resident landlords starting in April 2027, pushing the top rate up to 54%. The Green Party housing spokesperson, Iris Duane, says there [\u2026]",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/greens-back-on-warpath-against-private-landlords/",
-      "source": "Landlord Today",
-      "published": "Mon, 07 Dec 2026 00:02:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2769657187.jpg",
-      "ai_summary": "- The Green Party is pressing the Scottish Government to implement rent controls alongside a new landlord tax increase, pushing property income tax rates for landlords to 54% by April 2027.  \n- Housing spokesperson Iris Duane emphasizes the need for these measures to address housing affordability and fairness in the rental market."
+      "id": "https://thenegotiator.co.uk/news/agencies-people-news/letting-agents-buried-under-paperwork-mountain/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agents-buried-under-paperwork-mountain",
+      "title": "Letting agents \u2018buried under paperwork mountain\u2019",
+      "summary": "Almost all agents say they are frustrated by the amount of admin they face every day, new research reveals.\nThe post Letting agents \u2018buried under paperwork mountain\u2019 appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/agencies-people-news/letting-agents-buried-under-paperwork-mountain/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agents-buried-under-paperwork-mountain",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 05:55:36 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Propoly-office-image.png",
+      "ai_summary": "- Letting agents in the UK are overwhelmed by excessive paperwork, with nearly all expressing frustration over daily administrative burdens.  \n- New research highlights the urgent need for streamlined processes in the property management sector."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/teach-in-for-landlords-ahead-of-database-roll-out/",
-      "title": "Teach-in for landlords ahead of database roll out",
-      "summary": "The webinar is tomorrow",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/teach-in-for-landlords-ahead-of-database-roll-out/",
-      "source": "Landlord Today",
-      "published": "Mon, 07 Dec 2026 00:00:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1545205661.jpg",
-      "ai_summary": "- Landlords are invited to a crucial webinar tomorrow to prepare for the upcoming database rollout.  \n- The session aims to equip property owners with essential information and guidelines."
+      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/almost-half-of-vendors-would-take-less-from-a-chain-free-buyer/?utm_source=rss&utm_medium=rss&utm_campaign=almost-half-of-vendors-would-take-less-from-a-chain-free-buyer",
+      "title": "Almost half of vendors would take less from a chain-free buyer",
+      "summary": "LRG\u2019s research reveals a high level of reliance on agents by sellers to get lower offers accepted from buyers. \nThe post Almost half of vendors would take less from a chain-free buyer appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/almost-half-of-vendors-would-take-less-from-a-chain-free-buyer/?utm_source=rss&utm_medium=rss&utm_campaign=almost-half-of-vendors-would-take-less-from-a-chain-free-buyer",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 05:55:30 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/kevin-shaw.jpeg",
+      "ai_summary": "- Nearly 50% of property sellers are willing to accept lower offers from chain-free buyers, indicating a strong preference for more straightforward transactions.  \n- Research by LRG highlights sellers\u2019 heavy reliance on agents to negotiate better deals with buyers."
+    },
+    {
+      "id": "https://thenegotiator.co.uk/news/rental-market/average-rent-to-top-1400-a-month-next-year-says-zoopla/?utm_source=rss&utm_medium=rss&utm_campaign=average-rent-to-top-1400-a-month-next-year-says-zoopla",
+      "title": "Average rent to top \u00a31,400 a month next year, says Zoopla",
+      "summary": "Richard Donnell, Executive Director of Zoopla, explains: \"Rental inflation is picking up again as higher mortgage rates support rental demand.\"\nThe post Average rent to top \u00a31,400 a month next year, says Zoopla appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/average-rent-to-top-1400-a-month-next-year-says-zoopla/?utm_source=rss&utm_medium=rss&utm_campaign=average-rent-to-top-1400-a-month-next-year-says-zoopla",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 05:55:24 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/08/richard-donnell-1.jpeg",
+      "ai_summary": "- Average UK rent is projected to exceed \u00a31,400 per month in the coming year due to rising rental demand.  \n- Zoopla's Richard Donnell attributes this rental inflation to increased mortgage rates affecting the housing market."
+    },
+    {
+      "id": "https://thenegotiator.co.uk/news/rental-market/letting-agents-charge-up-to-864-for-landlord-database-registration/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agents-charge-up-to-864-for-landlord-database-registration",
+      "title": "Letting agents charge up to \u00a3864 for landlord database registration",
+      "summary": "Alfie Higgins, of agent comparison site Budgy, found that the most common fee was \u00a3720 among agents who have published their list of charges.\nThe post Letting agents charge up to \u00a3864 for landlord database registration appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/letting-agents-charge-up-to-864-for-landlord-database-registration/?utm_source=rss&utm_medium=rss&utm_campaign=letting-agents-charge-up-to-864-for-landlord-database-registration",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 05:55:11 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/11/Alfie-Higgins-Budgy.png",
+      "ai_summary": "- Letting agents are charging up to \u00a3864 for landlord database registration, with a typical fee of \u00a3720 reported by many agents.\n- The information comes from Alfie Higgins at Budgy, an agent comparison site that highlights increasing costs for landlords."
+    },
+    {
+      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/nationwide-reveals-house-price-outlook-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=nationwide-reveals-house-price-outlook-for-2027",
+      "title": "Nationwide reveals house price outlook for 2027",
+      "summary": "After a tricky 2026, average house prices are expected to rise by a \"modest\" 1% next year, says Nationwide's Robert Gardner.\nThe post Nationwide reveals house price outlook for 2027 appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/nationwide-reveals-house-price-outlook-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=nationwide-reveals-house-price-outlook-for-2027",
+      "source": "The Negotiator",
+      "published": "Fri, 11 Dec 2026 05:55:09 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/08/Robert-Gardner.jpg",
+      "ai_summary": "- Nationwide predicts a modest 1% increase in average house prices for 2027 following a challenging 2026.  \n- Robert Gardner emphasizes the need for cautious optimism in the property market's recovery."
     },
     {
       "id": "https://thenegotiator.co.uk/movers-and-shakers/strutt-parker-appoints-hyrbid-broker-in-south-west-london/?utm_source=rss&utm_medium=rss&utm_campaign=strutt-parker-appoints-hyrbid-broker-in-south-west-london",
@@ -170,77 +230,7 @@
       "source": "The Negotiator",
       "published": "Thu, 10 Dec 2026 05:55:51 +0000",
       "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Olly-Gerrish-joins-Strutt-Parker.jpg",
-      "ai_summary": "- Strutt & Parker enhances its presence in south west London by appointing Olly Gerrish, a former agent from Rampton Baseley.  \n- The new hire aims to boost coverage and service in key areas including Battersea, Clapham, and Wandsworth."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/agencies-people-news/estate-agents-feel-pressure-to-work-at-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=estate-agents-feel-pressure-to-work-at-christmas",
-      "title": "Estate agents \u2018feel pressure\u2019 to work at Christmas",
-      "summary": "Many agents are planning to work during the Christmas holidays in response to customer demand, research from EXP finds.\nThe post Estate agents \u2018feel pressure\u2019 to work at Christmas appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/agencies-people-news/estate-agents-feel-pressure-to-work-at-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=estate-agents-feel-pressure-to-work-at-christmas",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:33 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Office-worker-Xmas-EXP.png",
-      "ai_summary": "- Estate agents are responding to strong customer demand by planning to work over the Christmas holidays, according to research from EXP.  \n- The trend highlights the pressure on agents to remain accessible and cater to clients even during the festive season."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/house-price-hopes-hit-three-year-low-rics-warns/?utm_source=rss&utm_medium=rss&utm_campaign=house-price-hopes-hit-three-year-low-rics-warns",
-      "title": "House price hopes hit three-year low, RICS warns",
-      "summary": "RICS\u2019 Tarrant Parsons says higher mortgage rates are already dampening\u00a0fragile buyer confidence in the housing market.\nThe post House price hopes hit three-year low, RICS warns appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/house-price-hopes-hit-three-year-low-rics-warns/?utm_source=rss&utm_medium=rss&utm_campaign=house-price-hopes-hit-three-year-low-rics-warns",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:32 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/tarrant-parsons-2.jpeg",
-      "ai_summary": "- RICS reports that house price expectations have reached a three-year low, driven by soaring mortgage rates.  \n- Expert Tarrant Parsons highlights that these elevated rates are significantly undermining buyer confidence in the housing market."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/graduates-locked-out-of-buying-homes-mp-tells-commons/?utm_source=rss&utm_medium=rss&utm_campaign=graduates-locked-out-of-buying-homes-mp-tells-commons",
-      "title": "Graduates locked out of buying homes, MP tells Commons",
-      "summary": "Graduates must earn close to \u00a364,000 before their debt falls, leaving millions unable to buy, the Commons is told.\nThe post Graduates locked out of buying homes, MP tells Commons appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/graduates-locked-out-of-buying-homes-mp-tells-commons/?utm_source=rss&utm_medium=rss&utm_campaign=graduates-locked-out-of-buying-homes-mp-tells-commons",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:32 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2025/07/Property-market-potential-padlock.jpg",
-      "ai_summary": "- MPs reveal that graduates need to earn nearly \u00a364,000 to overcome student debt, hindering their ability to buy homes.  \n- Millions of young professionals face barriers in the housing market as high earnings remain out of reach."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/regulation-law-news/more-than-half-making-tax-digital-taxpayers-have-failed-to-file-updates/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-half-making-tax-digital-taxpayers-have-failed-to-file-updates",
-      "title": "More than half Making Tax Digital taxpayers fail to file updates",
-      "summary": "James Poyser, Chief Executive of Provestor, warns landlords remain confused about the Making Tax Digital changes.\nThe post More than half Making Tax Digital taxpayers fail to file updates appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/regulation-law-news/more-than-half-making-tax-digital-taxpayers-have-failed-to-file-updates/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-half-making-tax-digital-taxpayers-have-failed-to-file-updates",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:30 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/james-provestor.jpeg",
-      "ai_summary": "- Over 50% of taxpayers under Making Tax Digital are not submitting their updates, highlighting significant confusion among landlords.\n- Provestor's CEO, James Poyser, emphasizes the need for clearer guidance on the recent tax changes affecting property owners."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/martin-co-franchisees-complete-double-acquisition/?utm_source=rss&utm_medium=rss&utm_campaign=martin-co-franchisees-complete-double-acquisition",
-      "title": "Martin & Co franchisees complete double acquisition",
-      "summary": "Father and son team, John and Steve Frost, expand their Martin & Co Essex and Suffolk portfolio to three offices.\nThe post Martin & Co franchisees complete double acquisition appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/martin-co-franchisees-complete-double-acquisition/?utm_source=rss&utm_medium=rss&utm_campaign=martin-co-franchisees-complete-double-acquisition",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:30 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Martin-and-Co-John-and-Steve-Frost.jpg",
-      "ai_summary": "- Father-son duo John and Steve Frost increase their Martin & Co presence by acquiring two additional offices in Essex and Suffolk.  \n- The successful franchisees now operate a total of three locations, enhancing their regional portfolio."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/regulation-law-news/land-registry-forced-to-answer-more-boundary-dispute-queries/?utm_source=rss&utm_medium=rss&utm_campaign=land-registry-forced-to-answer-more-boundary-dispute-queries",
-      "title": "Land Registry forced to answer more boundary dispute queries",
-      "summary": "The agency says there has been a 40% leap in calls regarding uncertainty about boundary lines on property deeds.\nThe post Land Registry forced to answer more boundary dispute queries appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/regulation-law-news/land-registry-forced-to-answer-more-boundary-dispute-queries/?utm_source=rss&utm_medium=rss&utm_campaign=land-registry-forced-to-answer-more-boundary-dispute-queries",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:20 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Land-Registry-gardens.png",
-      "ai_summary": "- The Land Registry is experiencing a 40% surge in inquiries related to boundary disputes on property deeds.  \n- Increased calls highlight growing confusion among property owners over boundary lines."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/rental-market/landlord-fined-more-than-8000-for-renting-out-unsuitable-outbuilding/?utm_source=rss&utm_medium=rss&utm_campaign=landlord-fined-more-than-8000-for-renting-out-unsuitable-outbuilding",
-      "title": "Landlord fined more than \u00a38,000 for renting out \u2018unsuitable outbuilding\u2019",
-      "summary": "Redbridge Council says the investigation highlights how it is committed to protecting tenants against rogue landlords.\nThe post Landlord fined more than \u00a38,000 for renting out \u2018unsuitable outbuilding\u2019 appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/rental-market/landlord-fined-more-than-8000-for-renting-out-unsuitable-outbuilding/?utm_source=rss&utm_medium=rss&utm_campaign=landlord-fined-more-than-8000-for-renting-out-unsuitable-outbuilding",
-      "source": "The Negotiator",
-      "published": "Thu, 10 Dec 2026 05:55:18 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Redbridge.jpeg",
-      "ai_summary": "- A landlord in Redbridge has been fined over \u00a38,000 for unlawfully renting out an unsuitable outbuilding.  \n- The case underscores Redbridge Council's commitment to safeguarding tenants from rogue landlords."
+      "ai_summary": "- Strutt & Parker enhances its South West London presence by hiring former Rampton Baseley agent Olly Gerrish.  \n- The addition aims to boost coverage in key areas: Battersea, Clapham, and Wandsworth."
     }
   ]
 }
