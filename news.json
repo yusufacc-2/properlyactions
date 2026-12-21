@@ -1,7 +1,57 @@
 {
-  "last_updated": "2026-12-21T03:43:59.665028",
-  "article_count": 26,
+  "last_updated": "2026-12-21T13:38:16.474777",
+  "article_count": 27,
   "articles": [
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/evictions-have-plummeted-since-reforms-admits-generation-rent/",
+      "title": "Evictions plummet since reforms, admits Generation Rent",
+      "summary": "The proportion of renters who have been evicted has fallen to the lowest percentage in four years, admits activist group Generation Rent. A statement from the group says: \u201cAs we expected, the number of people who moved out because their tenancy was not renewed is much lower compared with previous years. \u201cAs the Renters Rights [\u2026]",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/evictions-have-plummeted-since-reforms-admits-generation-rent/",
+      "source": "Landlord Today",
+      "published": "Mon, 21 Dec 2026 00:20:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_354121799.jpg",
+      "ai_summary": "- Evictions among renters have dropped to a four-year low, according to Generation Rent, highlighting the impact of recent reforms.  \n- The group reports a significant reduction in tenants forced to move due to non-renewed tenancies, reflecting improved rental conditions."
+    },
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/governments-hmo-clampdown-slammed-by-landlord-group/",
+      "title": "Government\u2019s HMO clampdown slammed by landlord group",
+      "summary": "he National Residential Landlords Association has slammed a new government policy clampdown on HMOs.",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/governments-hmo-clampdown-slammed-by-landlord-group/",
+      "source": "Landlord Today",
+      "published": "Mon, 21 Dec 2026 00:05:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/Andy-Burnham.png",
+      "ai_summary": "- The National Residential Landlords Association strongly criticizes the UK government's new restrictions on Houses in Multiple Occupation (HMOs).  \n- Landlords express concern that the clampdown could negatively impact the rental market and housing availability."
+    },
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/labour-led-council-reveals-licensing-at-over-1200-per-property-2/",
+      "title": "Labour-led council reveals licensing at over \u00a31,200 per property",
+      "summary": "Fines go up to no less than \u00a340,000",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/labour-led-council-reveals-licensing-at-over-1200-per-property-2/",
+      "source": "Landlord Today",
+      "published": "Mon, 21 Dec 2026 00:03:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_506982190-1.jpg",
+      "ai_summary": "- A Labour-led council has introduced a licensing fee exceeding \u00a31,200 per property, raising concerns among landlords.\n- Non-compliance could result in hefty fines starting at \u00a340,000, intensifying the financial burden on property owners."
+    },
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-hit-with-massive-insurance-premium-hikes/",
+      "title": "Landlords hit with massive insurance premium hikes",
+      "summary": "Some premiums have seen rises approaching 20%",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-hit-with-massive-insurance-premium-hikes/",
+      "source": "Landlord Today",
+      "published": "Mon, 21 Dec 2026 00:02:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_172405205.jpg",
+      "ai_summary": "- Landlords face dramatic insurance premium increases, with some rising nearly 20%.  \n- The steep hikes are squeezing rental property owners amid ongoing economic challenges."
+    },
+    {
+      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/downbeat-forecasts-for-2027-housing-market-from-zoopla/",
+      "title": "Downbeat forecasts for 2027 housing market from Zoopla",
+      "summary": "Annual UK house price growth has halved from 1.4% a year ago to 0.7% now, says Zoopla. And the portal forecasts 4% fewer home moves in 2027 at 1.1m, with house prices rising by 0.5% in 2027 and 3.5%. This is likely to run well below the headline inflation rate, currently running at around 3.6% [\u2026]",
+      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/downbeat-forecasts-for-2027-housing-market-from-zoopla/",
+      "source": "Landlord Today",
+      "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2547680037.jpg",
+      "ai_summary": "- Zoopla reports a drop in annual UK house price growth from 1.4% to 0.7%, with a forecasted 4% decrease in home moves by 2027, totaling 1.1 million.  \n- House prices are predicted to rise by only 0.5% in 2027, trailing behind current inflation rates of about 3.6%."
+    },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/new-epc-rules-for-rental-sector-revealed-by-government/",
       "title": "New EPC rules for rental sector revealed by government",
@@ -10,7 +60,7 @@
       "source": "Landlord Today",
       "published": "Fri, 18 Dec 2026 00:07:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2156722019.jpg",
-      "ai_summary": "- New government rules mandate that landlords renting to lodgers or offering short-term lets must obtain an Energy Performance Certificate (EPC).  \n- Landlords are exempt from renewing expired EPCs as long as a tenant remains in the property."
+      "ai_summary": "- Landlords will soon be required to obtain Energy Performance Certificates (EPCs) for lodgers and short-term lets, boosting energy efficiency standards in the rental market. \n- Expired EPCs do not need to be renewed while a tenant occupies the property, easing compliance for property owners."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/what-do-landlords-think-of-extending-awaabs-law-to-private-rentals/",
@@ -20,7 +70,7 @@
       "source": "Landlord Today",
       "published": "Fri, 18 Dec 2026 00:05:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2135288951.jpg",
-      "ai_summary": "- Landlords are evaluating the potential impact of Awaab's Law extension, which aims to enhance tenant rights in private rentals under the Renters Rights Act.\n- The proposed changes could significantly alter responsibilities for landlords, sparking debate over compliance and tenant protections."
+      "ai_summary": "- Landlords express concerns over the proposed extension of Awaab's Law to private rentals, which is included in the Renters Rights Act.  \n- The law aims to enhance tenant protections, but landlords worry about the potential impact on rental yields and property management."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/activists-want-stronger-awaabs-law-applies-to-private-landlords/",
@@ -30,7 +80,7 @@
       "source": "Landlord Today",
       "published": "Fri, 18 Dec 2026 00:04:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2235982979.jpg",
-      "ai_summary": "- Generation Rent is pushing for an extension of Awaab\u2019s Law to apply stricter health and safety regulations to private landlords, mandating timely investigations of tenant concerns.  \n- The activist group demands government action to enforce accountability and ensure safer living conditions in the private rental sector."
+      "ai_summary": "- Generation Rent is pushing for the extension of Awaab\u2019s Law to private landlords, ensuring legal timelines for addressing health and safety issues in rented homes.  \n- The activist group is calling on the government to enforce stricter regulations to protect tenants from unsafe living conditions."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/new-mortgage-products-launched-to-woo-landlord-borrowers/",
@@ -40,7 +90,7 @@
       "source": "Landlord Today",
       "published": "Fri, 18 Dec 2026 00:00:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1666987021.jpg",
-      "ai_summary": "- Paragon Bank introduces three five-year fixed-rate buy-to-let mortgages with a \u00a32,495 flat fee and \u00a31,000 cashback, aimed at attracting landlord borrowers.  \n- The new products are available at 75% loan-to-value, with rates for single self-contained properties starting from 6.04%."
+      "ai_summary": "- Paragon Bank introduces three five-year fixed-rate buy-to-let mortgages with a flat fee of \u00a32,495, now offering loans up to \u00a31 million at 75% LTV and including \u00a31,000 cashback.  \n- Existing five-year fixed mortgage rates were reduced by 5bps; rates for single self-contained properties begin at 6.04%."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/is-burnhams-new-private-rental-policy-just-political-point-scoring/",
@@ -50,7 +100,7 @@
       "source": "Landlord Today",
       "published": "Thu, 17 Dec 2026 00:07:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/Andy-Burnham.png",
-      "ai_summary": "- Prime Minister Andy Burnham's new policy aims to empower councils to tackle empty or unsafe private rental homes through compulsory purchasing as part of his 10 Year Plan.\n- The National Residential Landlords Association challenges Burnham, demanding concrete action rather than mere political rhetoric."
+      "ai_summary": "- Prime Minister Andy Burnham's new policy aims to empower councils to compulsorily purchase vacant or unsafe private rental homes as part of a comprehensive 10 Year Plan.  \n- The National Residential Landlords Association challenges Burnham, demanding concrete action instead of mere political rhetoric.  "
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/five-years-of-rent-rises-ahead-market-forecast/",
@@ -60,7 +110,7 @@
       "source": "Landlord Today",
       "published": "Thu, 17 Dec 2026 00:05:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1928467268.jpg",
-      "ai_summary": "- A market forecast anticipates a cumulative rent increase of 15.1% in the UK between 2027 and 2031.  \n- Tenants should prepare for five years of consecutive rent hikes ahead."
+      "ai_summary": "- A market forecast predicts a cumulative rent increase of 15.1% in the UK over the next five years (2027-2031).  \n- Renters should brace for sustained hikes as rising demand continues to impact the rental market."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-bracing-themselves-for-a-difficult-2027-says-agent/",
@@ -70,7 +120,7 @@
       "source": "Landlord Today",
       "published": "Thu, 17 Dec 2026 00:04:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2395608093-scaled.jpg",
-      "ai_summary": "- Property experts predict landlords will face significant challenges in 2027, urging them to prepare for tough conditions ahead.\n- A lettings agent highlights potential difficulties that could impact rental markets and landlord profitability in the coming years."
+      "ai_summary": "- A lettings agent warns landlords to prepare for a challenging year ahead in 2027 due to potential market shifts.  \n- The outlook suggests significant difficulties that could impact rental income and property management strategies."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/lloyds-bank-rental-portfolio-nears-10000-homes/",
@@ -80,7 +130,7 @@
       "source": "Landlord Today",
       "published": "Thu, 17 Dec 2026 00:03:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_673842874.jpg",
-      "ai_summary": "- Lloyds Living is set to grow its rental portfolio to nearly 10,000 homes with a new deal for 527 freehold properties, scheduled for completion by 2029.\n- The homes, emphasizing high-quality family living, will be built by Bellway across seven residential developments."
+      "ai_summary": "- Lloyds Living is set to expand its rental portfolio with the acquisition of 527 new-build homes from Bellway, boosting its total to nearly 10,000 properties.\n- The new homes, focused on high-quality family housing, will be completed by the end of 2029 across seven residential developments."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/big-rise-in-accidental-landlords-reported-in-2026/",
@@ -90,7 +140,7 @@
       "source": "Landlord Today",
       "published": "Thu, 17 Dec 2026 00:02:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2547680037.jpg",
-      "ai_summary": "- A significant shift in the rental market, with 30% of a lettings agency's inventory now consisting of properties owned by accidental landlords.  \n- The rise indicates a growing trend of homeowners renting out properties unintentionally, impacting property dynamics in the UK."
+      "ai_summary": "- In 2026, 30% of a letting agency's inventory consists of properties owned by accidental landlords.  \n- The rise indicates a significant trend of homeowners renting out their properties unintentionally."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/councils-to-get-powers-to-purchase-poor-quality-private-rental-homes/",
@@ -100,7 +150,7 @@
       "source": "Landlord Today",
       "published": "Wed, 16 Dec 2026 11:35:10 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/Andy-Burnham.png",
-      "ai_summary": "- The UK government is set to empower councils to compulsorily purchase substandard or abandoned private rental properties, enhancing housing safety and standards.  \n- Prime Minister Andy Burnham will outline these measures in the upcoming Ten Year Plan, targeting homes that do not meet basic living conditions.  "
+      "ai_summary": "- The UK government is set to empower councils to compulsorily purchase substandard or vacant private rental properties, enhancing housing quality and safety.  \n- Prime Minister Andy Burnham\u2019s upcoming Ten Year Plan aims to tackle the issue of poorly maintained rental homes by simplifying the purchase process for local authorities."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/prison-sentence-for-landlord-after-major-safety-failure/",
@@ -110,7 +160,7 @@
       "source": "Landlord Today",
       "published": "Wed, 16 Dec 2026 00:11:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_2377734171.jpg",
-      "ai_summary": "- Landlord Kalsoom Ali receives a suspended prison sentence for neglecting gas safety checks at her rental property, violating safety laws.\n- Ali's case emphasizes the importance of compliance with Health and Safety Executive regulations after an investigation revealed significant oversight."
+      "ai_summary": "- Landlord Kalsoom Ali receives a suspended prison sentence for neglecting gas safety checks in her rental property, endangering tenant safety.  \n- She pleaded guilty to violating gas safety legislation and disregarding enforcement actions from the Health and Safety Executive (HSE)."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/epc-mountain-to-climb-as-new-data-reveals-landlords-dilemma/",
@@ -120,7 +170,7 @@
       "source": "Landlord Today",
       "published": "Wed, 16 Dec 2026 00:10:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_1942403509.jpg",
-      "ai_summary": "- Over 50% of UK landlords face a significant energy efficiency challenge, owning properties with EPC ratings below C, as revealed by Pegasus Insight.  \n- The research indicates that 57% of landlords have at least one property rated EPC D, E, F, or lower, underscoring the urgent need for improvements in the Private Rented Sector."
+      "ai_summary": "- Over 50% of UK landlords possess rental properties with Energy Performance Certificate (EPC) ratings below C, underscoring a significant energy efficiency issue in the Private Rented Sector.  \n- According to Pegasus Insight, 57% of landlords face the challenge of upgrading properties rated EPC D, E, or F in light of new energy efficiency regulations."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/database-mess-landlords-in-the-dark-some-advised-not-to-register-yet/",
@@ -130,7 +180,7 @@
       "source": "Landlord Today",
       "published": "Wed, 16 Dec 2026 00:08:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_542934601.jpg",
-      "ai_summary": "- Over 58% of landlords unaware of the government's new rental property database launching this week, according to a Landlord Association survey.\n- Only 26% of surveyed landlords had any knowledge of the upcoming changes, highlighting significant communication gaps in the rollout."
+      "ai_summary": "- Over 58% of landlords are unaware of the UK government's new rental property database, set to launch this week, according to a recent survey by the Landlord Association.  \n- The survey, conducted over ten weeks with 2,840 participants, reveals a significant knowledge gap among landlords regarding this important regulatory initiative."
     },
     {
       "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/charges-on-landlords-slammed-by-property-website/",
@@ -140,47 +190,67 @@
       "source": "Landlord Today",
       "published": "Wed, 16 Dec 2026 00:06:00 +0000",
       "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_336450779.jpg",
-      "ai_summary": "- Budgy, a letting agency comparison website, criticizes new charges imposed on landlords in the UK.  \n- The charges could impact rental affordability and deter landlords from entering the market."
+      "ai_summary": "- Budgy, a letting agency comparison website, criticizes new charges imposed on landlords, arguing they add unnecessary financial burdens.  \n- The platform urges for reform to promote fair practices in the property rental market."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/138660/",
-      "title": "Landlord hit with fine after \u201cserious failings\u201d",
-      "summary": "The landlord pleaded guilty to five offences",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/138660/",
-      "source": "Landlord Today",
-      "published": "Wed, 16 Dec 2026 00:00:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/landlord-today-icon.png",
-      "ai_summary": "- A landlord has been fined for serious safety and regulatory failings after pleading guilty to five offences.  \n- The ruling highlights the consequences of neglecting property management standards in the UK rental market."
+      "id": "https://thenegotiator.co.uk/news/regulation-law-news/short-term-lets-to-require-epc-rating-government-reveals/?utm_source=rss&utm_medium=rss&utm_campaign=short-term-lets-to-require-epc-rating-government-reveals",
+      "title": "Short-term lets to require EPC rating, Government reveals",
+      "summary": "Energy Performance Certificate rules will apply to holiday lets and there will be no grace period for Houses in Multiple Occupation, ministers say.\nThe post Short-term lets to require EPC rating, Government reveals appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/short-term-lets-to-require-epc-rating-government-reveals/?utm_source=rss&utm_medium=rss&utm_campaign=short-term-lets-to-require-epc-rating-government-reveals",
+      "source": "The Negotiator",
+      "published": "Mon, 21 Dec 2026 05:55:52 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2025/02/EPC-deadline.jpg",
+      "ai_summary": "- New regulations mandate that short-term holiday lets must obtain Energy Performance Certificates (EPC) to comply with energy efficiency standards.  \n- Houses in Multiple Occupation (HMOs) will not receive a grace period, ensuring immediate enforcement of the EPC requirement by the government."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/nrla-outrage-at-database-go-ahead-despite-unanswered-questions/",
-      "title": "NRLA outrage at database go-ahead despite unanswered questions",
-      "summary": "The chief executive of the National Residential Landlords Association (NRLA) has issued an angry statement as the controversial landlord database rolls out. Landlords with properties in the West Midlands are the first to be able to register details onto the database \u2013 that started this week. Now Ben Beadle says: \u201cIt is beyond disappointing that [\u2026]",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/nrla-outrage-at-database-go-ahead-despite-unanswered-questions/",
-      "source": "Landlord Today",
-      "published": "Tue, 15 Dec 2026 00:05:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_542934601.jpg",
-      "ai_summary": "- The National Residential Landlords Association (NRLA) expresses outrage over the rollout of a controversial landlord database in the West Midlands, voicing concerns over unresolved issues.  \n- NRLA chief executive Ben Beadle condemns the situation as \"beyond disappointing,\" highlighting serious apprehensions surrounding the database's implications for landlords."
+      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/property-sellers-get-closer-to-asking-prices/?utm_source=rss&utm_medium=rss&utm_campaign=property-sellers-get-closer-to-asking-prices",
+      "title": "Property sellers get closer to asking prices",
+      "summary": "Sale prices were closer to asking amounts in third quarter, according to Marc von Grundherr, of Benham and Reeves.\nThe post Property sellers get closer to asking prices appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/property-sellers-get-closer-to-asking-prices/?utm_source=rss&utm_medium=rss&utm_campaign=property-sellers-get-closer-to-asking-prices",
+      "source": "The Negotiator",
+      "published": "Mon, 21 Dec 2026 05:55:45 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Marc-von-Grundherr-sold-sign.png",
+      "ai_summary": "- Sellers are increasingly achieving sale prices closer to their asking amounts in Q3, highlighting a shift in market dynamics.  \n- Marc von Grundherr from Benham and Reeves indicates rising buyer willingness to meet seller expectations."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-advised-to-delay-database-entry-until-privacy-row-settled/",
-      "title": "Landlords advised to delay database entry until privacy row settled",
-      "summary": "The National Residential Landlords Association (NRLA) has urged members to resist registering with the government database until a privacy row is resolved. The resolution is likely to happen within days. The association had given the government until last Friday to commit to: Publishing a full privacy notice Confirming its data retention policy Clarifying how it [\u2026]",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/landlords-advised-to-delay-database-entry-until-privacy-row-settled/",
-      "source": "Landlord Today",
-      "published": "Mon, 14 Dec 2026 00:07:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/landlord-today-icon.png",
-      "ai_summary": "- The National Residential Landlords Association (NRLA) is urging landlords to postpone registering with the government database amidst ongoing privacy concerns.\n- A resolution to the privacy issues is anticipated within days, as the NRLA awaits key commitments from the government, including a comprehensive privacy notice and clarification on data policies."
+      "id": "https://thenegotiator.co.uk/news/regulation-law-news/propertymark-backs-awaabs-law-for-prs-but-calls-for-phased-rollout/?utm_source=rss&utm_medium=rss&utm_campaign=propertymark-backs-awaabs-law-for-prs-but-calls-for-phased-rollout",
+      "title": "Propertymark backs Awaab\u2019s Law for PRS but calls for phased rollout",
+      "summary": "Tim Thomas, of Propertymark, warns against new rules creating unrealistic pressures for agents and landlords.\nThe post Propertymark backs Awaab\u2019s Law for PRS but calls for phased rollout appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/regulation-law-news/propertymark-backs-awaabs-law-for-prs-but-calls-for-phased-rollout/?utm_source=rss&utm_medium=rss&utm_campaign=propertymark-backs-awaabs-law-for-prs-but-calls-for-phased-rollout",
+      "source": "The Negotiator",
+      "published": "Mon, 21 Dec 2026 05:55:38 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/timthomas.jpeg",
+      "ai_summary": "- Propertymark supports Awaab's Law for the private rental sector but emphasizes the need for a gradual implementation to avoid overwhelming agents and landlords.  \n- Tim Thomas cautions that rushing new regulations could lead to unrealistic pressures for those in the property industry."
     },
     {
-      "id": "https://www.landlordtoday.co.uk/breaking-news/2026/12/rogue-landlords-will-just-ignore-database-warns-property-expert/",
-      "title": "Rogue landlords will just ignore database, warns property expert",
-      "summary": "Tomorrow sees the start of the long process of creating the private rental database \u2013 but there are fears some landlords may just ignore it. Registration opens tomorrow in the West Midlands, and landlords in the region will have until 14 March 2027 to sign up. Landlords in the East of England can register from [\u2026]",
-      "url": "https://www.landlordtoday.co.uk/breaking-news/2026/12/rogue-landlords-will-just-ignore-database-warns-property-expert/",
-      "source": "Landlord Today",
-      "published": "Mon, 14 Dec 2026 00:06:00 +0000",
-      "image": "https://www.landlordtoday.co.uk/wp-content/uploads/sites/3/shutterstock_542934601.jpg",
-      "ai_summary": "- The West Midlands will begin creating a private rental database, with registration for landlords opening tomorrow and a deadline of March 14, 2027.  \n- Experts warn that rogue landlords may disregard this new database, undermining its intended effectiveness."
+      "id": "https://thenegotiator.co.uk/news/welsh-holiday-let-cut-doesnt-go-far-enough/?utm_source=rss&utm_medium=rss&utm_campaign=welsh-holiday-let-cut-doesnt-go-far-enough",
+      "title": "Welsh holiday let cut \u2018doesn\u2019t go far enough\u2019",
+      "summary": "Wales has cut its letting threshold from 182 nights to 147 from April, but operators say the evidence is missing.\nThe post Welsh holiday let cut \u2018doesn\u2019t go far enough\u2019 appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/welsh-holiday-let-cut-doesnt-go-far-enough/?utm_source=rss&utm_medium=rss&utm_campaign=welsh-holiday-let-cut-doesnt-go-far-enough",
+      "source": "The Negotiator",
+      "published": "Mon, 21 Dec 2026 05:55:33 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2024/09/HMO-Wales.jpg",
+      "ai_summary": "- Wales reduces the letting threshold for holiday rentals from 182 nights to 147, effective April, in response to concerns from local operators.\n- Operators argue that the policy lacks sufficient evidence and does not adequately address the challenges faced by the industry."
+    },
+    {
+      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/busiest-day-for-home-moves-revealed-as-cost-of-moving-drops/?utm_source=rss&utm_medium=rss&utm_campaign=busiest-day-for-home-moves-revealed-as-cost-of-moving-drops",
+      "title": "Busiest day for home moves revealed as cost of moving drops",
+      "summary": "Reallymoving\u2019s Rob Houghton highlights the key home moving figures for 2026 and remains hopeful of a busy 2027 for the market.\nThe post Busiest day for home moves revealed as cost of moving drops appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/busiest-day-for-home-moves-revealed-as-cost-of-moving-drops/?utm_source=rss&utm_medium=rss&utm_campaign=busiest-day-for-home-moves-revealed-as-cost-of-moving-drops",
+      "source": "The Negotiator",
+      "published": "Mon, 21 Dec 2026 05:55:24 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Untitled-18-December-2026-at-12.16.32.jpeg",
+      "ai_summary": "- Reallymoving's Rob Houghton discusses 2026 home moving data, indicating a significant uptick in activity expected for 2027.\n- The cost of moving homes is decreasing, contributing to the highest recorded day for home moves."
+    },
+    {
+      "id": "https://thenegotiator.co.uk/news/rental-market/leaders-predicts-shift-to-fully-managed-lets-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=leaders-predicts-shift-to-fully-managed-lets-in-2027",
+      "title": "Leaders predicts shift to fully-managed lets in 2027",
+      "summary": "Allison Thompson, Chief Lettings Officer at Leaders, suggests more compliance requirements next year mean landlords will be calling on agents for support.\nThe post Leaders predicts shift to fully-managed lets in 2027 appeared first on The Negotiator.",
+      "url": "https://thenegotiator.co.uk/news/rental-market/leaders-predicts-shift-to-fully-managed-lets-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=leaders-predicts-shift-to-fully-managed-lets-in-2027",
+      "source": "The Negotiator",
+      "published": "Mon, 21 Dec 2026 05:55:06 +0000",
+      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/AllisonThompson.jpeg",
+      "ai_summary": "- Leaders anticipates a significant shift towards fully-managed rental properties by 2027 as landlords increasingly seek support from agents due to upcoming compliance demands.  \n- Chief Lettings Officer Allison Thompson emphasizes that rising regulations will drive this trend, highlighting a growing reliance on professional property management."
     },
     {
       "id": "https://thenegotiator.co.uk/columns/kate-faulkner/kate-3-comment-what-will-higher-interest-rates-mean-for-house-prices-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=kate-3-comment-what-will-higher-interest-rates-mean-for-house-prices-in-2027",
@@ -190,7 +260,7 @@
       "source": "The Negotiator",
       "published": "Sat, 19 Dec 2026 10:49:03 +0000",
       "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/house-prices-housing-estate-kate-faulkner.jpg",
-      "ai_summary": "- Rising interest rates may lead to a cooling of house prices in 2027, as mortgage costs and inflation create ongoing uncertainty for buyers and sellers.\n- Analyst Kate Faulkner emphasizes the need for vigilance in the property market, highlighting potential challenges homeowners could face in maintaining value amidst these financial pressures."
+      "ai_summary": "- Higher interest rates are likely to exert downward pressure on house prices in 2027, driven by ongoing mortgage cost uncertainties and inflation challenges.\n- Kate Faulkner highlights the need for buyers and investors to navigate the unpredictable housing market landscape as economic conditions evolve."
     },
     {
       "id": "https://thenegotiator.co.uk/news/regulation-law-news/prime-minister-calls-out-bad-landlords-in-housing-focused-10-year-plan/?utm_source=rss&utm_medium=rss&utm_campaign=prime-minister-calls-out-bad-landlords-in-housing-focused-10-year-plan",
@@ -200,67 +270,7 @@
       "source": "The Negotiator",
       "published": "Fri, 18 Dec 2026 05:55:58 +0000",
       "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/andy-burnham.jpeg",
-      "ai_summary": "- Andy Burnham unveils a 10-year plan aimed at increasing council housebuilding and enforcing stricter regulations on negligent landlords.\n- The initiative seeks to improve living conditions by addressing the issue of substandard rental properties."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/products-services-news/mortgage-lending-criteria-relaxed-under-new-rules/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-lending-criteria-relaxed-under-new-rules",
-      "title": "Mortgage lending criteria relaxed under new rules",
-      "summary": "The FCA issues new guidelines for mortgages to help more first-time buyers and self employed workers secure loans.\nThe post Mortgage lending criteria relaxed under new rules appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/products-services-news/mortgage-lending-criteria-relaxed-under-new-rules/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-lending-criteria-relaxed-under-new-rules",
-      "source": "The Negotiator",
-      "published": "Fri, 18 Dec 2026 05:55:36 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2025/12/fca-approved.jpg",
-      "ai_summary": "- The FCA introduces relaxed mortgage lending criteria aimed at boosting accessibility for first-time buyers and self-employed workers.  \n- New guidelines are set to enhance loan approvals, making it easier for these groups to secure mortgages."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/land-new-homes/jump-in-new-build-stats-offers-government-boost/?utm_source=rss&utm_medium=rss&utm_campaign=jump-in-new-build-stats-offers-government-boost",
-      "title": "Jump in new build stats offers Government boost",
-      "summary": "Official figures reveal 26% rise in new builds in the past year as the Government strives towards its housebuilding target.\nThe post Jump in new build stats offers Government boost appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/land-new-homes/jump-in-new-build-stats-offers-government-boost/?utm_source=rss&utm_medium=rss&utm_campaign=jump-in-new-build-stats-offers-government-boost",
-      "source": "The Negotiator",
-      "published": "Fri, 18 Dec 2026 05:55:29 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2024/11/Building-image.jpg",
-      "ai_summary": "- New build statistics show a significant 26% increase over the past year, bolstering the Government's housebuilding ambitions.  \n- This surge in construction aligns with ongoing efforts to meet national housing targets.  "
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/products-services-news/mortgage-lending-forecast-to-surpass-post-financial-crisis-peak/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-lending-forecast-to-surpass-post-financial-crisis-peak",
-      "title": "Mortgage lending forecast to surpass post-financial crisis peak",
-      "summary": "Kate Davies, executive director of the Intermediary Mortgage Lenders Association, suggests there are signs that lending could surge in 2027.\nThe post Mortgage lending forecast to surpass post-financial crisis peak appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/products-services-news/mortgage-lending-forecast-to-surpass-post-financial-crisis-peak/?utm_source=rss&utm_medium=rss&utm_campaign=mortgage-lending-forecast-to-surpass-post-financial-crisis-peak",
-      "source": "The Negotiator",
-      "published": "Fri, 18 Dec 2026 05:55:25 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/kate-davies-1.jpeg",
-      "ai_summary": "- Mortgage lending is expected to exceed its post-financial crisis peak, with predictions of a significant surge by 2027.  \n- Kate Davies of the Intermediary Mortgage Lenders Association highlights emerging signs of this impending growth in lending activity."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/bank-of-england-calls-housing-a-pocket-of-weakness/?utm_source=rss&utm_medium=rss&utm_campaign=bank-of-england-calls-housing-a-pocket-of-weakness",
-      "title": "Bank of England calls housing a \u2018pocket of weakness\u2019",
-      "summary": "Rate-setters have singled out the housing market as weak, with advertised mortgage rates up 1.3 percentage points since February.\nThe post Bank of England calls housing a \u2018pocket of weakness\u2019 appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/bank-of-england-calls-housing-a-pocket-of-weakness/?utm_source=rss&utm_medium=rss&utm_campaign=bank-of-england-calls-housing-a-pocket-of-weakness",
-      "source": "The Negotiator",
-      "published": "Fri, 18 Dec 2026 05:55:03 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/10/Bank-of-England-UK-economy-property-market-impact-.jpg",
-      "ai_summary": "- The Bank of England identifies the housing market as a \"pocket of weakness,\" highlighting rising challenges.  \n- Advertised mortgage rates have surged by 1.3 percentage points since February, exacerbating the situation."
-    },
-    {
-      "id": "https://thenegotiator.co.uk/columns/kate-faulkner/regional-property-market-update-south-and-east-price-growth-slows/?utm_source=rss&utm_medium=rss&utm_campaign=regional-property-market-update-south-and-east-price-growth-slows",
-      "title": "REGIONAL PROPERTY MARKET UPDATE: South and East price growth slows",
-      "summary": "Property market expert, Kate Faulkner, examines why prices across the Midlands and North are continuing to outperform southern regions. \nThe post REGIONAL PROPERTY MARKET UPDATE: South and East price growth slows appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/columns/kate-faulkner/regional-property-market-update-south-and-east-price-growth-slows/?utm_source=rss&utm_medium=rss&utm_campaign=regional-property-market-update-south-and-east-price-growth-slows",
-      "source": "The Negotiator",
-      "published": "Thu, 17 Dec 2026 22:23:28 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/regional-property-market-uk-heat-map-kate-faulkner.jpg",
-      "ai_summary": "- Midlands and North property prices are on the rise, while growth in the South and East is slowing down significantly.  \n- Market expert Kate Faulkner explores the reasons behind this regional disparity in property performance.  "
-    },
-    {
-      "id": "https://thenegotiator.co.uk/news/uk-housing-market-news/bank-of-england-reveals-latest-interest-rate-decision-2/?utm_source=rss&utm_medium=rss&utm_campaign=bank-of-england-reveals-latest-interest-rate-decision-2",
-      "title": "Bank of England reveals latest interest rate decision",
-      "summary": "The Bank of England's Monetary Policy Committee, led by Andrew Bailey, has made its final interest rate decision of 2026.\nThe post Bank of England reveals latest interest rate decision appeared first on The Negotiator.",
-      "url": "https://thenegotiator.co.uk/news/uk-housing-market-news/bank-of-england-reveals-latest-interest-rate-decision-2/?utm_source=rss&utm_medium=rss&utm_campaign=bank-of-england-reveals-latest-interest-rate-decision-2",
-      "source": "The Negotiator",
-      "published": "Thu, 17 Dec 2026 12:02:46 +0000",
-      "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/12/Andrew-Bailey.jpeg",
-      "ai_summary": "- The Bank of England's Monetary Policy Committee, headed by Andrew Bailey, finalized its interest rate decision for 2026.  \n- This marks a significant development in the UK property market as interest rates directly influence borrowing costs and housing affordability."
+      "ai_summary": "- Andy Burnham unveils a comprehensive 10-year strategy aimed at increasing council housebuilding and improving housing standards.  \n- The plan includes strict measures against landlords who neglect property maintenance and fail to provide safe living conditions."
     }
   ]
 }
